@@ -1,0 +1,14 @@
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Generated experiment logs (existing committed results are preserved)
+*.log
+keras_tuner_logs/
+catboost_info/
